@@ -38,7 +38,7 @@ The code is organized in a deeply nested structure for stability:
 All code implementations in this repository are verified with:
 
 - **Norminette**: 100% compliance with the 42 coding standard.
-- **Headers**: Standard 42 headers with user `lilyass`.
+- **Headers**: Standard 42 headers with user `Zord-zx`.
 - **Formatting**: Tab-based indentation and proper function scoping.
 
 > [!IMPORTANT]
